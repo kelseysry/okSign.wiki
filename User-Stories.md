@@ -1,0 +1,40 @@
+# User Stories
+
+# 1. Login 
+* As a User, I want to login to my account so I can use the website.
+### Acceptance Criteria
+* Login form included on Splash page `/`
+* User will need to fill out form fields: valid email and password
+* After filling out form and clicking a Submit button, User account is logged into
+* User is redirected to `/home` page
+* User's name is displayed at top of page to indicated User is logged in
+
+# 2. Sign Up 
+* As a User, I want to create an account so I can use the website.
+### Acceptance Criteria
+* Sign Up form can be accessed via Splash page `/` and appear as a modal. 
+* User will need to fill out form fields: first name, last name, valid email, create new password, and confirm password
+* After filling out form and clicking a Submit button, User account is created
+* User is redirected to `/home` page
+* User's name is displayed at top of page to indicated User is logged in
+
+
+# 3. Logout 
+* As a User, I want to log out of my account when I am done using the website.
+### Acceptance Criteria
+* A link/button on header can be clicked to Logout of User's account
+* User is redirected to Splash page `/`
+
+# 4. Demo User
+* As a User, I want to bypass the sign up process and be able to use the website's full functionality.
+### Acceptance Criteria
+* A link/button on header can be clicked to Login as a Demo User
+* User is redirected to `/home` page
+* The name "Demo User" is displayed at top of page to indicated Demo User is logged in
+
+# 5. Error Handling 
+* As a developer, I will validate the forms for signing up and logging in a user. 
+### Acceptance Criteria
+* log in - if a user types the wrong email or password, or the user doesn't exist in the database, the user won't be able to log in. 
+* sign up - a user cannot sign up if the inputted email already exists. A error message will pop up if a user enters an incorrect field. 
+
