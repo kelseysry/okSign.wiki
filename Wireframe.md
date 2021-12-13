@@ -19,4 +19,8 @@
 # 5. All conversations a user has 
 ![conversations](https://res.cloudinary.com/mabmab/image/upload/v1639432558/okSign/Screen_Shot_2021-12-13_at_1.55.11_PM_y8jojh.png)
 
-# 6.
+# 6. Individual conversation between user and match
+![message](https://res.cloudinary.com/mabmab/image/upload/v1639433035/okSign/Screen_Shot_2021-12-13_at_2.03.14_PM_lsukcp.png)
+
+# 7. Profile page for the user logged in 
+![profile](https://res.cloudinary.com/mabmab/image/upload/v1639433080/okSign/Screen_Shot_2021-12-13_at_2.04.18_PM_u4d72y.png)
