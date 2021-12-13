@@ -26,4 +26,4 @@
 - Users can search for other users by location and by terms included in a user's bio. 
 
 # 7. Match Percentage 
-- Each question is scored by 10 points. (I'm trying to figure out whether to store the points on the frontend or the backend)
+- Each question is scored by 10 points. (I'm trying to figure out whether to store the points on the frontend or the backend and how to match users)
