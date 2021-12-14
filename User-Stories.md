@@ -51,10 +51,9 @@
 ## Create (POST)
 * As a logged-in User, I want to be able to send messages to users that I match with. 
 ### Acceptance Criteria
-* Posting Messages 
-  * There is a chat box in which a user can send a message and also read replies from the user's match. 
-  * When a user sends a message, their text will be rendered in the chatbox. 
-  * The most recent message is displayed at the bottom. 
+* There is a chat box in which a user can send a message and also read replies from the user's match. 
+* When a user sends a message, their text will be rendered in the chatbox. 
+* The most recent message is displayed at the bottom. 
   
 ## Update (PUT)
 * As a Logged-in User, I want to be able to edit my messages so that I can fix any errors I made
