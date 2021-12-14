@@ -75,17 +75,22 @@
 ## View (GET) 
 * As a Logged-in User, I want to view Questions available for me to answer.
 ### Acceptance Criteria
-* On `/questions`, I should be able to scroll through the question form and see what I have answered. If I'm a brand new user, this page will have been rendered already with default answers that I can edit. 
+* On `/questions`, I should be able to scroll through the question form and see what I have answered. 
+* If I'm a brand new user, this page will have been rendered already with default answers that I can edit. 
+* There is an edit button I can click on to edit the answers in the question form.  
   
 ## Update (PUT)
 * As a Logged-in User, I want to be able to edit my answers to questions, so they will correctly reflect who I am to my potential matches. 
 ### Acceptance Criteria
 * As a user I will be able to click an edit button that is only authorized (visible) to me, allowing me to change the contents of my answers. 
+* The answers in this question form are only visible to the logged-in user. Another user cannot edit the question form for another user. 
+* When I click submit, my answers to the question form will be updated, and I will receive new matches based on the answers. 
 
 ## Delete (DELETE)
 * As a Logged-in User, I want to be able to delete my questions so that I can avoid answering questions I don't feel comfortable answering.
 ### Acceptance Criteria
 * As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
+* I will not be able to delete questions for other users. 
 
 ------------------------------
 
