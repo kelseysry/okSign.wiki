@@ -62,3 +62,22 @@
 * As a Logged-in User, I want to be able to delete my messages so that when I can take back my embarrassing jokes.
 ### Acceptance Criteria
 * As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
+
+
+
+# 6. Questions 
+
+## View (GET) 
+* As a Logged-in User, I want to view Questions available for me to answer.
+### Acceptance Criteria
+* On `/questions`, I should be able to scroll through the question form and see what I have answered. If I'm a brand new user, this page will have been rendered already with default answers that I can edit. 
+  
+## Update (PUT)
+* As a Logged-in User, I want to be able to edit my answers to questions, so they will correctly reflect who I am to my potential matches. 
+### Acceptance Criteria
+* As a user I will be able to click an edit button that is only authorized (visible) to me, allowing me to change the contents of my answers. 
+
+## Delete (DELETE)
+* As a Logged-in User, I want to be able to delete my questions so that I can avoid answering questions I don't feel comfortable answering.
+### Acceptance Criteria
+* As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
