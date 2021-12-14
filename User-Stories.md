@@ -65,7 +65,7 @@
 
 
 
-# 6. Questions 
+# 7. Questions 
 
 ## View (GET) 
 * As a Logged-in User, I want to view Questions available for me to answer.
