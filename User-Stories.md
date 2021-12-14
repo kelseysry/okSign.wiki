@@ -41,27 +41,33 @@
 ------------------------------
 
 # 6. Message 
+
+## View (GET) 
+* As a Logged-in User, I can see all conversations I have with my matches on a page. If I click on a conversation, I can view messages from one of my matches so I can read my match's messages and reply to my match. 
+### Acceptance Criteria  
+* On `/conversations`, I should be able to scroll through and view all conversations I currently have with my matches.     
+* On `/conversations/chat/:id`, I should be able to scroll through one conversation and see messages between me and one of my matches. 
+
 ## Create (POST)
 * As a logged-in User, I want to be able to send messages to users that I match with. 
 ### Acceptance Criteria
 * Posting Messages 
-  * A link/button is displayed on the header for all the conversations a user has. 
   * There is a chat box in which a user can send a message and also read replies from the user's match. 
-
-## View (GET) 
-* As a Logged-in User, I want to view messages from my match so I can read and reply to my match. 
-### Acceptance Criteria
-* On `/conversations/chat/:id`, I should be able to scroll through the conversation. 
+  * When a user sends a message, their text will be rendered in the chatbox. 
+  * The most recent message is displayed at the bottom. 
   
 ## Update (PUT)
 * As a Logged-in User, I want to be able to edit my messages so that I can fix any errors I made
 ### Acceptance Criteria
 * As a user I will be able to click an edit button that is only authorized (visible) to me, allowing me to change the contents of my message. 
+* As a user, I cannot edit other users' text messages. 
 
 ## Delete (DELETE)
 * As a Logged-in User, I want to be able to delete my messages so that when I can take back my embarrassing jokes.
 ### Acceptance Criteria
 * As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
+* As a user, I cannot delete other users' text messages. 
+
 
 
 
@@ -81,3 +87,8 @@
 * As a Logged-in User, I want to be able to delete my questions so that I can avoid answering questions I don't feel comfortable answering.
 ### Acceptance Criteria
 * As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
+
+------------------------------
+
+# 8. READ ME 
+As a 
