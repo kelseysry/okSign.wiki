@@ -38,3 +38,27 @@
 * log in - if a user types the wrong email or password, or the user doesn't exist in the database, the user won't be able to log in. 
 * sign up - a user cannot sign up if the inputted email already exists. A error message will pop up if a user enters an incorrect field. 
 
+------------------------------
+
+# 6. Message 
+## Create (POST)
+* As a logged-in User, I want to be able to send messages to users that I match with. 
+### Acceptance Criteria
+* Posting Messages 
+  * A link/button is displayed on the header for all the conversations a user has. 
+  * There is a chat box in which a user can send a message and also read replies from the user's match. 
+
+## View (GET) 
+* As a Logged-in User, I want to view messages from my match so I can read and reply to my match. 
+### Acceptance Criteria
+* On `/conversations/chat/:id`, I should be able to scroll through the conversation. 
+  
+## Update (PUT)
+* As a Logged-in User, I want to be able to edit my messages so that I can fix any errors I made
+### Acceptance Criteria
+* As a user I will be able to click an edit button that is only authorized (visible) to me, allowing me to change the contents of my message. 
+
+## Delete (DELETE)
+* As a Logged-in User, I want to be able to delete my messages so that when I can take back my embarrassing jokes.
+### Acceptance Criteria
+* As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
