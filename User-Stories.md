@@ -92,7 +92,4 @@
 * As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
 * I will not be able to delete questions for other users. 
 
-------------------------------
-
-# 8. READ ME 
-As a 
+ 
