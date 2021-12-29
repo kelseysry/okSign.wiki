@@ -86,10 +86,31 @@
 * The answers in this question form are only visible to the logged-in user. Another user cannot edit the question form for another user. 
 * When I click submit, my answers to the question form will be updated, and I will receive new matches based on the answers. 
 
-## Delete (DELETE)
-* As a Logged-in User, I want to be able to delete my questions so that I can avoid answering questions I don't feel comfortable answering.
-### Acceptance Criteria
-* As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my post. 
-* I will not be able to delete questions for other users. 
 
+
+# 8. Profile 
+
+## View (GET) 
+* As a Logged-in User, I want to be able to view my profile and other profiles on okSign.
+### Acceptance Criteria
+* On `/profiles/id`, I should be able to view my profile at whatever id (number) it is at. 
+* If I'm a brand new user, this page will have a profile form that I can fill out to generate my profile. 
+* There is an edit button I can click on to edit the details in my profile
+
+## Create (POST)
+* As a logged-in User, I want to be able to create a profile. 
+### Acceptance Criteria
+* There is a profile form that is first rendered for brand new users on their profile page. 
+  
+## Update (PUT)
+* As a Logged-in User, I want to be able to edit my profile 
+### Acceptance Criteria
+* As a user I will be able to click an edit button that is only authorized (visible) to me, allowing me to change the contents of my profile. 
+* When I click submit, my profile will be updated. 
+
+## Delete (DELETE)
+* As a Logged-in User, I want to be able to delete my profile. 
+### Acceptance Criteria
+* As a user I will be able to click a delete button that is only authorized (visible) to me, allowing me to delete my profile. 
+* I will not be able to delete another user's profile.
  
