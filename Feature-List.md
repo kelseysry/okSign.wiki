@@ -35,3 +35,5 @@
 # 8. Search 
 - Users can search for other users by location, gender (women or men), and horoscope. 
 
+# 9. Audio player 
+- Users can upload audio recordings to answer a question on their profile for potential matches to see. 
